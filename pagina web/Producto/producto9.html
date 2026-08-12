@@ -1,0 +1,134 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <meta name="author" content="David Barranco">
+    <!--se usa para tener compatibilidad con explorer-->
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <!--compatibilidad con microsoft explorer-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!--link para enlazar pagina que genera icon-->
+</head>
+
+<body>
+
+    <!--header section-->
+
+    <header>
+        <h1><a href="../principal/index.html">Creacion & Diseño</a></h1>
+
+
+        <nav class="menu">
+            <ul>
+                <li><a href="../principal/index.html">Inicio</a></li>
+                <li><a href="../nosotros/nosotros.html">Nosotros</a></li>
+                <li><a href="../servicios/index.html">Servicios</a></li>
+                <li><a href="../bblog/index.html">blog</a></li>
+
+
+            </ul>
+            <!--lista no ordenada de header-->
+        </nav>
+    </header>
+
+    <nav class="top-bar">
+
+        <div class="contacto">
+            <i href="#" class="fa-solid fa-envelope"></i>
+            <a href="#">contacto@creacionesydiseno.com</a>
+            <span class="divider" aria-hidden="true"></span>
+            <!--etiqueta para colocar divicion entre correo y wpp-->
+            <i href="#" class="fa-brands fa-square-whatsapp"></i>
+            <a href="#">301 663 9325</a>
+        </div>
+        <!--contenedor de contacto-->
+
+        <div class="contenedor-buscador">
+            <form class="buscador">
+                <input type="search" name="buscar" placeholder="Buscador... ">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+        <!--contenedor del buscador-->
+
+        <div class="boton">
+            <button><a href="../login/login.html">iniciar sesion</a></button>
+            <button><a href="../formulario/index-registro.html">Registrarce</a></button>
+            <!--para enlzar un index de otra carpeta se debe colocar al inicio ../nombre carpeta/nombre archivo.html-->
+        </div>
+        <!--contenedor de button iniciar sesion y registrace-->
+
+    </nav>
+
+    <!-- producto SECTION -->
+
+
+    <section class="detalle-producto">
+        <div class="galeria">
+            <img src="img/camisa 9.jpg" alt="" class="camisa">
+        </div>
+
+        <div class="info">
+            <h1>Camisa Oversize</h1>
+            <span>$50.000</span>
+
+            <hr>
+
+            <div class="grupo">
+
+                <h3>Talla</h3>
+
+                <div class="tallas">
+
+                    <button>2-4</button>
+                    <button>6-8</button>
+                    <button>10-12</button>
+                    <button>14-16</button>
+                    <button>S</button>
+                    <button>M</button>
+                    <button>L</button>
+                    <button>xL</button>
+                    <button>XXL</button>
+
+                </div>
+
+                <div class="grupo">
+
+                    <h3>Cantidad</h3>
+
+                    <div class="cantidad">
+                        <button>-</button>
+                        <button>1</button>
+                        <button>+</button>
+
+                    </div>
+
+
+                    <button class="btn-carrito"> Agregar al carrito</button>
+                    <button class="btn-carrito"> Comprar ahora</button>
+
+                </div>
+
+
+                <div class="tabla-talla">
+
+                    <img src="img/tabla.png" alt="">
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </section>
+</body>
+
+</html>

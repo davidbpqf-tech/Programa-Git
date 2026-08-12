@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>creacionesydiseño</title>
+    <link rel="icon" type="imagen/png" href="img/icon C&D.png">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <meta name="author" content="David Barranco">
+    <!--se usa para tener compatibilidad con explorer-->
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <!--compatibilidad con microsoft explorer-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!--link para enlazar pagina que genera icon-->
+</head>
+
+<body>
+
+    <!--header section-->
+
+    <header>
+        <h1><a href="../principal/index.html">Creacion & Diseño</a></h1>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="../principal/index.html">Inicio</a></li>
+                <li><a href="../nosotros/nosotros.html">Nosotros</a></li>
+                <li><a href="../servicios/index.html">Servicios</a></li>
+                <li><a href="../bblog/index.html">blog</a></li>
+
+
+            </ul>
+            <!--lista no ordenada de header-->
+        </nav>
+    </header>
+
+    <nav class="top-bar">
+
+        <div class="contacto">
+            <i href="#" class="fa-solid fa-envelope"></i>
+            <a href="#">contacto@creacionesydiseno.com</a>
+            <span class="divider" aria-hidden="true"></span>
+            <!--etiqueta para colocar divicion entre correo y wpp-->
+            <i href="#" class="fa-brands fa-square-whatsapp"></i>
+            <a href="#">301 663 9325</a>
+        </div>
+        <!--contenedor de contacto-->
+
+        <div class="contenedor-buscador">
+            <form class="buscador">
+                <input type="search" name="buscar" placeholder="Buscador... ">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+        <!--contenedor del buscador-->
+
+        <div class="boton">
+            <button><a href="../login/login.html">iniciar sesion</a></button>
+            <button><a href="../formulario/index-registro.html">Registrarce</a></button>
+            <!--para enlzar un index de otra carpeta se debe colocar al inicio ../nombre carpeta/nombre archivo.html-->
+        </div>
+        <!--contenedor de button iniciar sesion y registrace-->
+
+    </nav>
+
+    <!-- Sección de Blog -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Nuestro Blog & Ideas</h2>
+            <p class="section-subtitle">Consejos de diseño, tendencias de decoración y novedades sobre productos
+                personalizados</p>
+
+            <div class="blog-grid">
+                <!-- Artículo 1 -->
+                <article class="blog-card">
+                    <div class="blog-image-container">
+                        <img src="img/vinilo blog.png" alt="Sala moderna decorada con vinilos de pared minimalistas">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">10 de Junio, 2026</span>
+                        <h3>Cómo elegir el vinilo decorativo ideal para tu sala u oficina</h3>
+                        <p>Descubre los estilos, colores y tamaños que mejor se adaptan a tus espacios para darles un
+                            toque elegante y moderno sin saturar el ambiente.</p>
+                        <a href="#" class="blog-read-more">Leer más &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="blog-card">
+                    <div class="blog-image-container">
+                        <img src="img/mugs blog.png"
+                            alt="Mugs personalizados con diseños estéticos en tonos beige y marrón">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">28 de Mayo, 2026</span>
+                        <h3>Tendencias en Mugs Personalizados: Minimalismo en tonos tierra</h3>
+                        <p>La combinación de colores beige y marrón se ha convertido en la favorita para regalar y para
+                            crear merchandising corporativo sofisticado.</p>
+                        <a href="#" class="blog-read-more">Leer más &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Artículo 3 -->
+                <article class="blog-card">
+                    <div class="blog-image-container">
+                        <img src="img/camisas blog.png" alt="Proceso de diseño y estampado de suéteres personalizados">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">15 de Mayo, 2026</span>
+                        <h3>Guía de cuidados para que tus suéteres estampados duren más</h3>
+                        <p>Consejos prácticos de lavado y planchado para mantener los colores vivos y evitar que las
+                            impresiones de tus prendas se desgasten con el tiempo.</p>
+                        <a href="#" class="blog-read-more">Leer más &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-contenedor">
+
+            <div class="footer-logo">
+                <h2>Creaciones y Diseño</h2>
+
+            </div>
+
+            <nav class="footer-privacidad">
+                <ul>
+                    <li><a href="">Servicios</a></li>
+                    <li><a href="#">Politicas de privacidad</a></li>
+                    <li><a href="#">Mapas del sitio</a></li>
+                    <li><a href="#">Opciones de provacidad</a></li>
+
+                </ul>
+            </nav>
+
+            <div class="redes-sociales">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

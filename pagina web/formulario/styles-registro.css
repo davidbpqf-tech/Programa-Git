@@ -1,0 +1,84 @@
+. {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(imagen/marmol\ beish.jpg);
+}
+
+.form-registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    background: #facba1;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    font-family: calibri;
+    box-shadow: 7px 13px 37px #000;
+}
+
+.form-registro h4 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.controls {
+    width: 100%;
+    background: #fae8d9;
+    padding: 4px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    border: 1px solid #4c2d1f;
+    font-family: calibri;
+    font-size: 18px;
+    color: #4c2d1f;
+    transition: all ease-in-out 250ms;
+}
+
+.form-registro input {
+    color: #4c2d1f;
+}
+
+
+.form-registro p {
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 40px;
+}
+
+.form-registro a {
+    color: #4c2d1f;
+    text-decoration: none;
+}
+
+.form-registro a:hover {
+    color: #ffffff;
+}
+
+.form-registro .boton {
+    width: 100%;
+    background: #4c2d1f;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+}
+
+.form-registro input:hover {
+    background-color: #fff9f3;
+    color: #4c2d1f;
+}

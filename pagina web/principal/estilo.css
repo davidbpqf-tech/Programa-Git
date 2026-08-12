@@ -1,0 +1,412 @@
+* {
+    padding: 0;
+    text-decoration: none;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif
+}
+
+header {
+    /* con este selector modifico de manera generar header*/
+    background: linear-gradient(90deg, #f0b37e, #f5ccb0 54%, #d79f76);
+    /* le da color degradado al header*/
+    color: #4c2d1f;
+    /* le da color a los textos en heaer*/
+    display: flex;
+    /* coloca el texto del lado del otro*/
+    justify-content: space-around;
+    /* separa el texto del logo*/
+    align-items: center;
+    /* centra verticalmente el texto enheader*/
+    padding: 15px;
+    /* da el grosos del header*/
+}
+
+h1 a {
+    font-size: 45px;
+    color: #702f11;
+}
+
+h1 a:hover {
+    color: white;
+}
+
+.menu ul {
+    /* modifico en general el ul*/
+    display: flex;
+    gap: 20px;
+    /* Espacio entre los enlaces */
+    list-style: none;
+}
+
+.menu a {
+    /* solo modifica cada uno de los enlaces (a) de nav*/
+    text-decoration: none;
+    /* le quita la linea infoerior a los enlaces */
+    color: #4c2d1f;
+    /* le da color colro al texto enlace*/
+}
+
+.menu a:hover {
+    /* da el efecto de cambio de color cuando se da clic*/
+    color: white;
+}
+
+
+@media (max-width: 430px) {
+
+    header,
+    nav {
+        flex-direction: column;
+    }
+
+    nav {
+        margin: 15px;
+        align-items: center;
+    }
+
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    padding: 10px 60px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .4);
+}
+
+.contacto,
+.contenedor-buscador,
+.boton {
+    flex: 1;
+}
+
+.contenedor-buscador {
+    display: flex;
+    justify-content: center;
+}
+
+.contacto {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+}
+
+.contacto i {
+    text-decoration: none;
+    color: #4c2d1f;
+    font-size: 17px;
+}
+
+.contacto i:hover {
+    color: #d79f76;
+}
+
+.contacto a {
+    text-decoration: none;
+    color: #4c2d1f;
+    font-size: 17px;
+}
+
+.contacto a:hover {
+    color: #d79f76;
+}
+
+.divider {
+    width: 1px;
+    height: 20px;
+    background-color: #702f11;
+}
+
+.contenedor-buscador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-buscador button {
+    background-color: #702f11;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contenedor-buscador button:hover {
+    background-color: #efc0aa;
+}
+
+.contenedor-buscador input {
+    flex: 1;
+    padding: 10px 20px;
+    font-size: 10px;
+    border-radius: 8px;
+    background-color: #e1e1e1;
+}
+
+.boton button {
+    background-color: #702f11;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton button:hover {
+    background-color: #efc0aa;
+}
+
+.boton button a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.boton {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    /* Los envía a la derecha */
+    align-items: center;
+    gap: 5px;
+    /* Separa los botones 5 píxeles */
+}
+
+/*=======================================
+         
+               HERO
+
+=======================================*/
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .1), rgba(0, 0, 0, .1)),
+        url("../principal/img/fondo.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-texto {
+    width: 50%;
+}
+
+.hero-texto h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    color: #4c2d1f;
+
+}
+
+.hero-texto h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    color: #702f11;
+}
+
+.hero-texto p {
+    font-size: 34px;
+    color: #5b4b42;
+    font-family: "Great Vibes", cursive;
+    margin-bottom: 5px;
+
+}
+
+.hero-texto h1,
+.hero-texto h2,
+.hero-texto p {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #4c2d1f;
+    color: white;
+    text-decoration: none;
+    padding: 18px 45px;
+    border-radius: 12px;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9d5f26;
+}
+
+/*=======================================
+         
+             E-COMERS
+
+=======================================*/
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(4, 340px);
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    text-decoration: none;
+
+
+}
+
+.card-producto {
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+    transition: .3s;
+    cursor: pointer;
+
+}
+
+.card-producto:hover {
+    transform: translateY(-5px);
+
+}
+
+.imagen {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, .15);
+
+
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.imagen:hover img {
+    transform: scale(1.1);
+}
+
+
+.info {
+
+    padding: 15px;
+    color: #9d5f26;
+
+}
+
+.info h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 500;
+
+}
+
+
+
+.precio {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.btn-carrito {
+    display: inline-block;
+    background: #4c2d1f;
+    color: white;
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn-carrito:hover {
+    background: #9d5f26;
+}
+
+
+/*=======================================
+         
+               footer
+
+=======================================*/
+
+footer {
+    /* con este selector modifico de manera generar header*/
+    background: linear-gradient(90deg, #f0b37e, #f5ccb0 54%, #d79f76);
+    /* le da color degradado al header*/
+    color: #4c2d1f;
+    /* le da color a los textos en heaer*/
+    display: flex;
+    /* coloca el texto del lado del otro*/
+    justify-content: center;
+    /* separa el texto del logo*/
+    align-items: center;
+    /* centra verticalmente el texto enheader*/
+    padding: 48px;
+    /* da el grosos del header*/
+    margin-top: 45px;
+}
+
+h2 {
+    font-size: 45px;
+    color: #4c2d1f;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.footer-privacidad ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+
+}
+
+.footer-privacidad a {
+    color: #4c2d1f;
+    font-size: 20px;
+
+}
+
+.footer-privacidad a:hover {
+    color: #fcfcfb;
+
+
+}
+
+.redes-sociales {
+    display: flex;
+    flex-direction: row;
+    /* También puedes omitir esta línea, ya que row es el valor por defecto */
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 30px;
+    margin-top: 15px;
+
+}
+
+.redes-sociales a {
+    color: #4c2d1f;
+}
+
+.redes-sociales a:hover {
+    color: #fff;
+}

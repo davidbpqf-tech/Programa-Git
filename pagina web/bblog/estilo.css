@@ -1,0 +1,367 @@
+* {
+    padding: 0;
+    text-decoration: none;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif
+}
+
+header {
+    /* con este selector modifico de manera generar header*/
+    background: linear-gradient(90deg, #f0b37e, #f5ccb0 54%, #d79f76);
+    /* le da color degradado al header*/
+    color: #4c2d1f;
+    /* le da color a los textos en heaer*/
+    display: flex;
+    /* coloca el texto del lado del otro*/
+    justify-content: space-around;
+    /* separa el texto del logo*/
+    align-items: center;
+    /* centra verticalmente el texto enheader*/
+    padding: 15px;
+    /* da el grosos del header*/
+}
+
+
+h1 a {
+    font-size: 45px;
+    color: #702f11;
+}
+
+h1 a:hover {
+    color: white;
+}
+
+.menu ul {
+    /* modifico en general el ul*/
+    display: flex;
+    gap: 20px;
+    /* Espacio entre los enlaces */
+    list-style: none;
+}
+
+.menu a {
+    /* solo modifica cada uno de los enlaces (a) de nav*/
+    text-decoration: none;
+    /* le quita la linea infoerior a los enlaces */
+    color: #4c2d1f;
+    /* le da color colro al texto enlace*/
+}
+
+.menu a:hover {
+    /* da el efecto de cambio de color cuando se da clic*/
+    color: white;
+}
+
+
+@media (max-width: 430px) {
+
+    header,
+    nav {
+        flex-direction: column;
+    }
+
+    nav {
+        margin: 15px;
+        align-items: center;
+    }
+
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    padding: 10px 60px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .4);
+}
+
+.contacto,
+.contenedor-buscador,
+.boton {
+    flex: 1;
+}
+
+.contenedor-buscador {
+    display: flex;
+    justify-content: center;
+}
+
+.contacto {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+}
+
+.contacto i {
+    text-decoration: none;
+    color: #4c2d1f;
+    font-size: 17px;
+}
+
+.contacto i:hover {
+    color: #d79f76;
+}
+
+.contacto a {
+    text-decoration: none;
+    color: #4c2d1f;
+    font-size: 17px;
+}
+
+.contacto a:hover {
+    color: #d79f76;
+}
+
+.divider {
+    width: 1px;
+    height: 20px;
+    background-color: #702f11;
+}
+
+.contenedor-buscador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-buscador button {
+    background-color: #702f11;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contenedor-buscador button:hover {
+    background-color: #efc0aa;
+}
+
+.contenedor-buscador input {
+    flex: 1;
+    padding: 10px 20px;
+    font-size: 10px;
+    border-radius: 8px;
+    background-color: #e1e1e1;
+}
+
+.boton button {
+    background-color: #702f11;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton button:hover {
+    background-color: #efc0aa;
+}
+
+.boton button a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.boton {
+
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    /* Los envía a la derecha */
+    align-items: center;
+    gap: 5px;
+    /* Separa los botones 5 píxeles */
+}
+
+
+/* --- ESTILOS PARA LA SECCIÓN DE BLOG --- */
+
+.blog-section {
+    padding: 80px 5%;
+    background-color: #ffffff;
+    /* Fondo blanco para alternar con secciones grises */
+}
+
+.blog-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Contenedor adaptado a FLEXBOX para las tarjetas del blog */
+.blog-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Tarjeta Individual del Blog */
+.blog-card {
+    background: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 300px;
+    /* Ancho base ideal para artículos */
+    max-width: 360px;
+    text-align: left;
+    /* El texto alineado a la izquierda luce mejor en blogs */
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de la imagen del post */
+.blog-image-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.blog-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-image-container img {
+    transform: scale(1.05);
+    /* Efecto zoom al pasar el cursor */
+}
+
+/* Contenido de texto dentro de la tarjeta */
+.blog-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.blog-date {
+    font-size: 0.85rem;
+    color: #e63946;
+    /* Color de acento de tu marca */
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.blog-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    color: #222;
+    line-height: 1.4;
+}
+
+.blog-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    /* Empuja el botón de "leer más" hacia abajo de forma alineada */
+}
+
+/* Enlace / Botón de "Leer más" */
+.blog-read-more {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.blog-read-more:hover {
+    color: #e63946;
+}
+
+.section-subtitle {
+    margin-bottom: 25px;
+}
+
+
+/*=======================================
+         
+               footer
+
+=======================================*/
+
+footer {
+    /* con este selector modifico de manera generar header*/
+    background: linear-gradient(90deg, #f0b37e, #f5ccb0 54%, #d79f76);
+    /* le da color degradado al header*/
+    color: #4c2d1f;
+    /* le da color a los textos en heaer*/
+    display: flex;
+    /* coloca el texto del lado del otro*/
+    justify-content: center;
+    /* separa el texto del logo*/
+    align-items: center;
+    /* centra verticalmente el texto enheader*/
+    padding: 48px;
+    /* da el grosos del header*/
+    margin-top: 45px;
+}
+
+h2 {
+    font-size: 45px;
+    color: #4c2d1f;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.footer-privacidad ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+
+}
+
+.footer-privacidad a {
+    color: #4c2d1f;
+    font-size: 20px;
+
+}
+
+.footer-privacidad a:hover {
+    color: #fcfcfb;
+
+
+}
+
+.redes-sociales {
+    display: flex;
+    flex-direction: row;
+    /* También puedes omitir esta línea, ya que row es el valor por defecto */
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 30px;
+    margin-top: 15px;
+
+}
+
+.redes-sociales a {
+    color: #4c2d1f;
+}
+
+.redes-sociales a:hover {
+    color: #fff;
+}
